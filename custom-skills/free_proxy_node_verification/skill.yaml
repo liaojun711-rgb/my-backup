@@ -1,0 +1,8 @@
+name: "free_proxy_node_verification"
+title: "Free Proxy Node Verification"
+description: "Verify a free proxy or VPN node on the user's actual device and network before calling it working, and report client limits plainly, whenever a free node is registered, imported or tested."
+category: "Privacy"
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
