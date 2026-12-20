@@ -1,0 +1,8 @@
+name: "safe_third_party_skill_install"
+title: "Safe Third Party Skill Install"
+description: "Install a forwarded third party skill in a pinned, reviewed and restricted form, and verify its first run cannot auto download components, read browser cookies or spend on paid keys, whenever the user asks to install a skill from a post or repository."
+category: "Learning and customization"
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active

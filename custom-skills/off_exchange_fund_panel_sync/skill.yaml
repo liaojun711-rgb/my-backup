@@ -1,0 +1,8 @@
+name: "off_exchange_fund_panel_sync"
+title: "Off-Exchange Fund Panel Sync"
+description: "Keep an off-exchange fund ledger, its tracking panel and daily review schedules on the same latest scheme, and verify pending-buy arithmetic before reporting totals, whenever a fund plan changes or a buy is recorded."
+category: "Finance"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

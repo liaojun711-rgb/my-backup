@@ -1,0 +1,8 @@
+name: "orphaned_device_revival"
+title: "Orphaned Device Revival"
+description: "Revive a discontinued smart device whose maker servers are gone by flashing community firmware, verifying hardware state and download integrity before diagnosing a failure, whenever such a device needs rescue."
+category: "Home"
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active

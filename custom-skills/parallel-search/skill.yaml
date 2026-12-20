@@ -1,0 +1,5 @@
+name: "parallel_search"
+title: "Parallel 公开资料搜索"
+description: "Search public material and batch-read public pages through the keyless Parallel MCP trial, with source links checked against official pages."
+category: "Work and knowledge"
+include_in_prompt: false

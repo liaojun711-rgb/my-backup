@@ -1,0 +1,8 @@
+name: "wechat_bridge_operations"
+title: "WeChat Bridge Operations"
+description: "Operate, check and switch the Muse WeChat iLink bridge (微信桥), covering QR login, owner binding, hook health, proactive pushes and image download failures, and use it whenever the user mentions the WeChat bot, a bridge switch, or WeChat replies stopping."
+category: "Communication"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
