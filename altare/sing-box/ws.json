@@ -1,0 +1,1 @@
+{"log": {"level": "info"}, "inbounds": [{"type": "vless", "tag": "ws-in", "listen": "::", "listen_port": 26189, "users": [{"uuid": "aa9cb635-2187-4755-aad8-80eeb29a5b07"}], "transport": {"type": "ws", "path": "/47910ad78fc91f72"}}], "outbounds": [{"type": "direct", "tag": "direct"}]}

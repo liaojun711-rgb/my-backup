@@ -1,0 +1,35 @@
+{
+  "log": {
+    "loglevel": "warning"
+  },
+  "inbounds": [
+    {
+      "tag": "xhttp-in",
+      "listen": "0.0.0.0",
+      "port": 26188,
+      "protocol": "vless",
+      "settings": {
+        "clients": [
+          {
+            "id": "0a9cb2b8-3283-40bf-9a86-7d36b21b8d45"
+          }
+        ],
+        "decryption": "none"
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "security": "none",
+        "xhttpSettings": {
+          "path": "/3f7bd6624f135642",
+          "mode": "packet-up"
+        }
+      }
+    }
+  ],
+  "outbounds": [
+    {
+      "protocol": "freedom",
+      "tag": "direct"
+    }
+  ]
+}
