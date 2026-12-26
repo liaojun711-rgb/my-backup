@@ -1,0 +1,1 @@
+{"inbounds": [{"listen": "0.0.0.0", "port": 26188, "protocol": "vless", "settings": {"clients": [{"id": "1bac9b6b-003b-4c96-834f-bfe5c9a54f58"}], "decryption": "none"}, "streamSettings": {"network": "tcp", "security": "none"}}], "outbounds": [{"protocol": "freedom"}]}

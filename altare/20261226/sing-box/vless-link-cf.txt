@@ -1,0 +1,1 @@
+vless://f74dc658-03d9-4fa3-a36a-de23c8d78dbc@software-using-avon-magnetic.trycloudflare.com:443?encryption=none&security=tls&sni=software-using-avon-magnetic.trycloudflare.com&fp=chrome&type=ws&path=%2Fvless#Altare-VLESS-CF

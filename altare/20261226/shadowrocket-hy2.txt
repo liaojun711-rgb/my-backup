@@ -1,0 +1,1 @@
+hysteria2://uAtI9jPf2y2dNSnHzHLT8YgCgcRVELHn@sg-sgp02.altare.global:26188?insecure=1&sni=sg-sgp02.altare.global#sg-hy2-26188
